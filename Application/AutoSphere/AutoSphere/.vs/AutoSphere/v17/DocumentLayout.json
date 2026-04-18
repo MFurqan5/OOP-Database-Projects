@@ -1,0 +1,195 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|c:\\users\\m furqan\\desktop\\autosphere\\autosphere\\autosphere\\ui\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|c:\\users\\m furqan\\desktop\\autosphere\\autosphere\\autosphere\\ui\\profilecust.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\profilecust.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|c:\\users\\m furqan\\desktop\\autosphere\\autosphere\\autosphere\\ui\\profilecust.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\profilecust.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|c:\\users\\m furqan\\desktop\\autosphere\\autosphere\\autosphere\\ui\\profilecust.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\profilecust.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|c:\\users\\m furqan\\desktop\\autosphere\\autosphere\\autosphere\\ui\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\autosphere\\ui\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\autosphere\\ui\\orderemp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\orderemp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\autosphere\\ui\\orderemp.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\orderemp.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\autosphere\\ui\\orderemp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\orderemp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\autosphere\\ui\\paymentreceive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\paymentreceive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\autosphere\\ui\\paymentreceive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\paymentreceive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProfileCust.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\ProfileCust.Designer.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\ProfileCust.Designer.cs",
+              "ToolTip": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\ProfileCust.Designer.cs",
+              "RelativeToolTip": "AutoSphere\\UI\\ProfileCust.Designer.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAnwAEBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T13:01:02.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProfileCust.cs",
+              "DocumentMoniker": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\ProfileCust.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\ProfileCust.cs",
+              "ToolTip": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\ProfileCust.cs",
+              "RelativeToolTip": "AutoSphere\\UI\\ProfileCust.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T13:00:25.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Customer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\Customer.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\Customer.cs",
+              "ToolTip": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\Customer.cs [Design]",
+              "RelativeToolTip": "AutoSphere\\UI\\Customer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T12:59:56.801Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProfileCust.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\ProfileCust.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\ProfileCust.cs",
+              "ToolTip": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\ProfileCust.cs [Design]",
+              "RelativeToolTip": "AutoSphere\\UI\\ProfileCust.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T12:59:45.51Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderEmp.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\OrderEmp.Designer.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\OrderEmp.Designer.cs",
+              "ToolTip": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\OrderEmp.Designer.cs",
+              "RelativeToolTip": "AutoSphere\\UI\\OrderEmp.Designer.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAhwHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T04:46:28.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PaymentReceive.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\PaymentReceive.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\PaymentReceive.cs",
+              "ToolTip": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\PaymentReceive.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T04:41:51.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PaymentReceive.cs",
+              "DocumentMoniker": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\PaymentReceive.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\PaymentReceive.cs",
+              "ToolTip": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\PaymentReceive.cs",
+              "RelativeToolTip": "AutoSphere\\UI\\PaymentReceive.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T04:41:52.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderEmp.cs",
+              "DocumentMoniker": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\OrderEmp.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\OrderEmp.cs",
+              "ToolTip": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\OrderEmp.cs",
+              "RelativeToolTip": "AutoSphere\\UI\\OrderEmp.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T04:41:23.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderEmp.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\OrderEmp.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\OrderEmp.cs",
+              "ToolTip": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\OrderEmp.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T04:40:20.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\Employee.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\Employee.cs",
+              "ToolTip": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\Employee.cs",
+              "RelativeToolTip": "AutoSphere\\UI\\Employee.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAASwEIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T04:38:00.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\Employee.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\Employee.cs",
+              "ToolTip": "C:\\Users\\M Furqan\\Desktop\\AutoSphere\\AutoSphere\\AutoSphere\\UI\\Employee.cs [Design]",
+              "RelativeToolTip": "AutoSphere\\UI\\Employee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T04:37:33.41Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

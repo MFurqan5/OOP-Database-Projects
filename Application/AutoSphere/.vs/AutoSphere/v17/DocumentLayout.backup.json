@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|d:\\visual studio\\universities\\uet\\semesters\\second_semester\\database_system\\lab\\final\\code\\general\\code\\autosphere\\autosphere\\ui\\partrequestadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\partrequestadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|d:\\visual studio\\universities\\uet\\semesters\\second_semester\\database_system\\lab\\final\\code\\general\\code\\autosphere\\autosphere\\ui\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|d:\\visual studio\\universities\\uet\\semesters\\second_semester\\database_system\\lab\\final\\code\\general\\code\\autosphere\\autosphere\\ui\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|d:\\visual studio\\universities\\uet\\semesters\\second_semester\\database_system\\lab\\final\\code\\general\\code\\autosphere\\autosphere\\ui\\partrequestadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\partrequestadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|d:\\visual studio\\universities\\uet\\semesters\\second_semester\\database_system\\lab\\final\\code\\general\\code\\autosphere\\autosphere\\ui\\ausermanageu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\ausermanageu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|d:\\visual studio\\universities\\uet\\semesters\\second_semester\\database_system\\lab\\final\\code\\general\\code\\autosphere\\autosphere\\ui\\ausermanageu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A961943-B45A-4859-808B-56B5224169E3}|AutoSphere\\AutoSphere.csproj|solutionrelative:autosphere\\ui\\ausermanageu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\AutoSphere\\UI\\Admin.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\Admin.cs",
+              "ToolTip": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\AutoSphere\\UI\\Admin.cs",
+              "RelativeToolTip": "AutoSphere\\UI\\Admin.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAASwHIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T16:06:48.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AUserManageU.cs",
+              "DocumentMoniker": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\AutoSphere\\UI\\AUserManageU.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\AUserManageU.cs",
+              "ToolTip": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\AutoSphere\\UI\\AUserManageU.cs",
+              "RelativeToolTip": "AutoSphere\\UI\\AUserManageU.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAhwDIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T15:58:49.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AUserManageU.cs [Design]",
+              "DocumentMoniker": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\AutoSphere\\UI\\AUserManageU.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\AUserManageU.cs",
+              "ToolTip": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\AutoSphere\\UI\\AUserManageU.cs [Design]",
+              "RelativeToolTip": "AutoSphere\\UI\\AUserManageU.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T15:58:47.797Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PartRequestAdmin.cs",
+              "DocumentMoniker": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\AutoSphere\\UI\\PartRequestAdmin.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\PartRequestAdmin.cs",
+              "ToolTip": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\AutoSphere\\UI\\PartRequestAdmin.cs",
+              "RelativeToolTip": "AutoSphere\\UI\\PartRequestAdmin.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAmwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T15:45:38.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PartRequestAdmin.cs [Design]",
+              "DocumentMoniker": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\AutoSphere\\UI\\PartRequestAdmin.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\PartRequestAdmin.cs",
+              "ToolTip": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\AutoSphere\\UI\\PartRequestAdmin.cs [Design]",
+              "RelativeToolTip": "AutoSphere\\UI\\PartRequestAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T15:44:35.14Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Admin.cs [Design]",
+              "DocumentMoniker": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\AutoSphere\\UI\\Admin.cs",
+              "RelativeDocumentMoniker": "AutoSphere\\UI\\Admin.cs",
+              "ToolTip": "D:\\visual studio\\Universities\\UET\\Semesters\\Second_Semester\\Database_System\\Lab\\Final\\Code\\General\\Code\\AutoSphere\\AutoSphere\\UI\\Admin.cs [Design]",
+              "RelativeToolTip": "AutoSphere\\UI\\Admin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T15:33:16.488Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
